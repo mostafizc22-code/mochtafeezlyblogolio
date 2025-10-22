@@ -1,0 +1,9 @@
+import 'jquery';
+import 'bootstrap'
+import '../lib/wow/wow.min.js';
+import 'jquery.easing';
+import '../lib/waypoints/waypoints.min.js';
+import 'jquery.counterup';
+import '../lib/lightbox/js/lightbox.min.js';
+import 'owl.carousel';
+import './main.js';
